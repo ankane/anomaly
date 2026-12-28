@@ -6,13 +6,13 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - ruby: "4.0"
+          - ruby: 4.1
             engine: ruby
           - ruby: 3.3
             engine: numo
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
       - uses: ruby/setup-ruby@v1
         with:
           ruby-version: ${{ matrix.ruby }}
